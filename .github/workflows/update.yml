@@ -1,0 +1,81 @@
+name: update
+
+on:
+  schedule:
+    - cron: "0 22,10 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/**"
+      - ".github/workflows/update.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-free-nodes
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install Python deps
+        run: pip install -r requirements.txt
+
+      - name: Download mihomo
+        env:
+          MIHOMO_VERSION: v1.19.36
+        run: |
+          set -euo pipefail
+          mkdir -p "$HOME/.local/bin"
+          curl -fsSL -o /tmp/mihomo.gz \
+            "https://github.com/MetaCubeX/mihomo/releases/download/${MIHOMO_VERSION}/mihomo-linux-amd64-${MIHOMO_VERSION}.gz"
+          gunzip -c /tmp/mihomo.gz > "$HOME/.local/bin/mihomo"
+          chmod +x "$HOME/.local/bin/mihomo"
+          "$HOME/.local/bin/mihomo" -v
+
+      - name: Update subscription
+        env:
+          MIHOMO_BIN: /home/runner/.local/bin/mihomo
+        run: python scripts/update.py
+
+      - name: Commit and push
+        id: commit
+        run: |
+          set -euo pipefail
+          if [ ! -f sub.yaml ] || [ ! -f sub.txt ] || [ ! -f sub-base64.txt ]; then
+            echo "No subscription files produced; skip commit."
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add sub.yaml sub.txt sub-base64.txt README.md
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          git commit -m "Update tested free nodes"
+          git push
+          echo "changed=true" >> "$GITHUB_OUTPUT"
+
+      - name: Purge jsDelivr cache
+        if: steps.commit.outputs.changed == 'true'
+        run: |
+          set -euo pipefail
+          for file in sub.yaml sub.txt sub-base64.txt README.md; do
+            curl -fsSL "https://purge.jsdelivr.net/gh/Jango567/free-nodes@main/${file}" || true
+            echo
+          done

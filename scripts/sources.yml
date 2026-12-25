@@ -1,0 +1,99 @@
+# 公开免费节点订阅源。每行一个 URL。
+# 可用占位符（按 UTC 日期展开）：
+#   {utc_date}   YYYYMMDD，例如 20261225
+#   {utc_year}   YYYY
+#   {utc_month}  MM
+#   {utc_day}    DD
+# fallback_yesterday: true 时，当天 URL 失败会再试昨天。
+# 某个源 404 或出错会被跳过，不会让整次更新失败。
+
+sources:
+  - name: haiwanai-yaml
+    url: https://raw.githubusercontent.com/haiwanai/free-nodes/main/sub.yaml
+
+  - name: haiwanai-txt
+    url: https://raw.githubusercontent.com/haiwanai/free-nodes/main/sub.txt
+
+  - name: danmaifu-v2ray
+    url: https://raw.githubusercontent.com/danmaifu/mianfeijiedian/main/feed/v2ray-{utc_date}.txt
+    fallback_yesterday: true
+
+  - name: danmaifu-clash
+    url: https://raw.githubusercontent.com/danmaifu/mianfeijiedian/main/feed/clash-{utc_date}.yaml
+    fallback_yesterday: true
+
+  - name: clashgithub-0-yaml
+    url: https://node.clashgithub.net/uploads/{utc_year}/{utc_month}/0-{utc_date}.yaml
+    fallback_yesterday: true
+
+  - name: clashgithub-0-txt
+    url: https://node.clashgithub.net/uploads/{utc_year}/{utc_month}/0-{utc_date}.txt
+    fallback_yesterday: true
+
+  - name: clashgithub-1-yaml
+    url: https://node.clashgithub.net/uploads/{utc_year}/{utc_month}/1-{utc_date}.yaml
+    fallback_yesterday: true
+
+  - name: clashgithub-1-txt
+    url: https://node.clashgithub.net/uploads/{utc_year}/{utc_month}/1-{utc_date}.txt
+    fallback_yesterday: true
+
+  - name: clashgithub-2-yaml
+    url: https://node.clashgithub.net/uploads/{utc_year}/{utc_month}/2-{utc_date}.yaml
+    fallback_yesterday: true
+
+  - name: clashgithub-2-txt
+    url: https://node.clashgithub.net/uploads/{utc_year}/{utc_month}/2-{utc_date}.txt
+    fallback_yesterday: true
+
+  - name: clashgithub-3-yaml
+    url: https://node.clashgithub.net/uploads/{utc_year}/{utc_month}/3-{utc_date}.yaml
+    fallback_yesterday: true
+
+  - name: clashgithub-3-txt
+    url: https://node.clashgithub.net/uploads/{utc_year}/{utc_month}/3-{utc_date}.txt
+    fallback_yesterday: true
+
+  - name: clashgithub-4-yaml
+    url: https://node.clashgithub.net/uploads/{utc_year}/{utc_month}/4-{utc_date}.yaml
+    fallback_yesterday: true
+
+  - name: clashgithub-4-txt
+    url: https://node.clashgithub.net/uploads/{utc_year}/{utc_month}/4-{utc_date}.txt
+    fallback_yesterday: true
+
+  - name: wlget
+    url: https://raw.githubusercontent.com/WLget/V2Ray_configs_64/master/ConfigSub_list.txt
+
+  - name: mfuu-sub
+    url: https://raw.githubusercontent.com/mfuu/FreeProxies/master/sub
+
+  - name: mfuu-yaml
+    url: https://raw.githubusercontent.com/mfuu/FreeProxies/master/sub.yaml
+
+  - name: ermaozi-v2ray
+    url: https://raw.githubusercontent.com/ermaozi/get_subscribe/main/subscribe/v2ray.txt
+
+  - name: ermaozi-clash
+    url: https://raw.githubusercontent.com/ermaozi/get_subscribe/main/subscribe/clash.yml
+
+  - name: free18-v2ray
+    url: https://raw.githubusercontent.com/free18/v2ray/main/v.txt
+
+  - name: free18-clash
+    url: https://raw.githubusercontent.com/free18/v2ray/main/c.yaml
+
+  - name: pawdroid
+    url: https://raw.githubusercontent.com/Pawdroid/Free-servers/main/sub
+
+  - name: mahdibland-txt
+    url: https://raw.githubusercontent.com/mahdibland/V2RayAggregator/master/Eternity.txt
+
+  - name: mahdibland-yaml
+    url: https://raw.githubusercontent.com/mahdibland/V2RayAggregator/master/Eternity.yml
+
+  - name: nomorewalls-txt
+    url: https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/list.txt
+
+  - name: nomorewalls-yaml
+    url: https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/list.yml

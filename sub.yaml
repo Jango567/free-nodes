@@ -1,0 +1,1309 @@
+mixed-port: 7890
+allow-lan: false
+mode: rule
+log-level: info
+ipv6: false
+dns:
+  enable: true
+  ipv6: false
+  enhanced-mode: fake-ip
+  fake-ip-range: 198.18.0.1/16
+  nameserver:
+  - 223.5.5.5
+  - https://doh.pub/dns-query
+  fallback:
+  - tls://1.1.1.1
+  - tls://8.8.8.8
+  fallback-filter:
+    geoip: true
+    geoip-code: CN
+proxies:
+- name: 🇺🇸美国 Reality 01
+  type: vless
+  server: 172.111.38.60
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  network: tcp
+  tls: true
+  udp: true
+  client-fingerprint: random
+  servername: cloudflare.com
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇺🇸美国 Reality 02
+  type: vless
+  server: 142.202.49.74
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  network: tcp
+  tls: true
+  udp: true
+  client-fingerprint: random
+  servername: cloudflare.com
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇺🇸美国 Reality 03
+  type: vless
+  server: 216.106.176.248
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  network: tcp
+  tls: true
+  udp: true
+  client-fingerprint: chrome
+  servername: cloudflare.com
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇺🇸美国 Reality 04
+  type: vless
+  server: 38.86.135.125
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  network: tcp
+  tls: true
+  udp: true
+  client-fingerprint: chrome
+  servername: cloudflare.com
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇺🇸美国 Reality 05
+  type: vless
+  server: 142.202.49.79
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  network: tcp
+  tls: true
+  udp: true
+  client-fingerprint: random
+  servername: cloudflare.com
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇺🇸美国 Reality 06
+  type: vless
+  server: 45.86.51.16
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  network: tcp
+  tls: true
+  udp: true
+  client-fingerprint: random
+  servername: cloudflare.com
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇺🇸美国 Reality 07
+  type: vless
+  server: 172.111.38.48
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  network: tcp
+  tls: true
+  udp: true
+  client-fingerprint: chrome
+  servername: cloudflare.com
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇺🇸美国 Reality 08
+  type: vless
+  server: 216.106.176.123
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  network: tcp
+  tls: true
+  udp: true
+  client-fingerprint: chrome
+  servername: cloudflare.com
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇺🇸美国 Reality 09
+  type: vless
+  server: 142.202.49.103
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  network: tcp
+  tls: true
+  udp: true
+  client-fingerprint: random
+  servername: cloudflare.com
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇺🇸美国 Reality 10
+  type: vless
+  server: 38.107.226.242
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  network: tcp
+  tls: true
+  udp: true
+  client-fingerprint: random
+  servername: cloudflare.com
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇺🇸美国 Reality 11
+  type: vless
+  server: 185.230.230.16
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  network: tcp
+  tls: true
+  udp: true
+  client-fingerprint: chrome
+  servername: cloudflare.com
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇺🇸美国 Reality 12
+  type: vless
+  server: 216.106.176.28
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  network: tcp
+  tls: true
+  udp: true
+  client-fingerprint: chrome
+  servername: cloudflare.com
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇺🇸美国 Reality 13
+  type: vless
+  server: 172.111.38.211
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  network: tcp
+  tls: true
+  udp: true
+  client-fingerprint: chrome
+  servername: cloudflare.com
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇺🇸美国 Reality 14
+  type: vless
+  server: 38.86.135.143
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  network: tcp
+  tls: true
+  udp: true
+  client-fingerprint: random
+  servername: cloudflare.com
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇺🇸美国 Reality 15
+  type: vless
+  server: 38.107.226.45
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  network: tcp
+  tls: true
+  udp: true
+  client-fingerprint: random
+  servername: cloudflare.com
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇺🇸美国 Reality 16
+  type: vless
+  server: 38.86.135.39
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  network: tcp
+  tls: true
+  udp: true
+  client-fingerprint: random
+  servername: cloudflare.com
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇺🇸美国 Reality 17
+  type: vless
+  server: 172.111.38.93
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  network: tcp
+  tls: true
+  udp: true
+  client-fingerprint: chrome
+  servername: cloudflare.com
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇺🇸美国 Reality 18
+  type: vless
+  server: 40.160.12.168
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  network: tcp
+  tls: true
+  udp: true
+  client-fingerprint: random
+  servername: cloudflare.com
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇺🇸美国 Reality 19
+  type: vless
+  server: 38.107.226.141
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  network: tcp
+  tls: true
+  udp: true
+  client-fingerprint: chrome
+  servername: cloudflare.com
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇺🇸美国 Reality 20
+  type: vless
+  server: 67.220.95.205
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  network: tcp
+  tls: true
+  udp: true
+  client-fingerprint: random
+  servername: cloudflare.com
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇺🇸美国 Reality 21
+  type: vless
+  server: 176.116.33.16
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  network: tcp
+  tls: true
+  udp: true
+  client-fingerprint: random
+  servername: cloudflare.com
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇺🇸美国 Reality 22
+  type: vless
+  server: 173.232.186.25
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  network: tcp
+  tls: true
+  udp: true
+  client-fingerprint: random
+  servername: cloudflare.com
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇺🇸美国 Reality 23
+  type: vless
+  server: 176.116.33.7
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  network: tcp
+  tls: true
+  udp: true
+  client-fingerprint: random
+  servername: cloudflare.com
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇺🇸美国 Reality 24
+  type: vless
+  server: 173.232.186.16
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  network: tcp
+  tls: true
+  udp: true
+  client-fingerprint: chrome
+  servername: cloudflare.com
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇺🇸美国 Reality 25
+  type: vless
+  server: 151.245.168.2
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  network: tcp
+  tls: true
+  udp: true
+  client-fingerprint: chrome
+  servername: cloudflare.com
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇺🇸美国 Reality 26
+  type: vless
+  server: 38.91.101.52
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  network: tcp
+  tls: true
+  udp: true
+  client-fingerprint: random
+  servername: cloudflare.com
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇺🇸美国 Reality 27
+  type: vless
+  server: 185.155.103.207
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  network: tcp
+  tls: true
+  udp: true
+  client-fingerprint: firefox
+  servername: cloudflare.com
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇺🇸美国 Reality 28
+  type: vless
+  server: 38.91.101.177
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  network: tcp
+  tls: true
+  udp: true
+  client-fingerprint: random
+  servername: cloudflare.com
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇺🇸美国 Reality 29
+  type: vless
+  server: 193.151.161.16
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  network: tcp
+  tls: true
+  udp: true
+  client-fingerprint: chrome
+  servername: cloudflare.com
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇺🇸美国 Reality 30
+  type: vless
+  server: 193.151.161.7
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  network: tcp
+  tls: true
+  udp: true
+  client-fingerprint: random
+  servername: cloudflare.com
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇺🇸美国 Reality 31
+  type: vless
+  server: 169.197.141.183
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  network: tcp
+  tls: true
+  udp: true
+  client-fingerprint: chrome
+  servername: cloudflare.com
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇺🇸美国 Hysteria2 01
+  type: hysteria2
+  server: 16.216.65.131
+  port: 8443
+  password: 2EeD-bWmZtzgHNfxBnUGWwwBOhPym0NjGkYVqOn8dvEIuTy6
+  sni: 16.216.65.131
+  skip-cert-verify: true
+- name: 🇺🇸美国 Hysteria2 02
+  type: hysteria2
+  server: 179.254.94.184
+  port: 8443
+  password: 0b396097d052915ef304b40d2bda6a2d
+  sni: 179.254.94.184
+  skip-cert-verify: true
+- name: 🇳🇱荷兰 Hysteria2 03
+  type: hysteria2
+  server: 171.22.183.158
+  port: 42848
+  password: 04920673-035c-410d-94e4-5b1469d3fb6f
+  sni: 171.22.183.158
+  skip-cert-verify: true
+- name: 🇳🇱荷兰 Hysteria2 04
+  type: hysteria2
+  server: 172.235.182.106
+  port: 47751
+  password: kZcIGgZ56NMs0lhYOyHoBdhTmTZoibQU
+  sni: api.push.apple.com
+  skip-cert-verify: true
+  obfs: salamander
+  obfs-password: wyoOcudctAvHXATWFq6_2dNYgOD3htWY
+- name: 🇳🇱荷兰 Hysteria2 05
+  type: hysteria2
+  server: 172.239.237.61
+  port: 47751
+  password: kZcIGgZ56NMs0lhYOyHoBdhTmTZoibQU
+  sni: api.push.apple.com
+  skip-cert-verify: true
+  obfs: salamander
+  obfs-password: wyoOcudctAvHXATWFq6_2dNYgOD3htWY
+- name: 🇵🇱波兰 Hysteria2 06
+  type: hysteria2
+  server: 91.211.27.231
+  port: 42848
+  password: 04920673-035c-410d-94e4-5b1469d3fb6f
+  skip-cert-verify: true
+- name: 🇺🇸美国 Hysteria2 07
+  type: hysteria2
+  server: 198.247.124.187
+  port: 23456
+  password: dongtaiwang.com
+  sni: 198.247.124.187
+  skip-cert-verify: true
+- name: 🇨🇭瑞士 Hysteria2 08
+  type: hysteria2
+  server: 140.238.213.114
+  port: 50160
+  password: 84a506ca5aca505696a454d828420b3f
+  sni: 140.238.213.114
+  skip-cert-verify: true
+- name: 🇯🇵日本 Hysteria2 09
+  type: hysteria2
+  server: 129.225.181.46
+  port: 8443
+  password: oracle_hy2_pass_2026
+  sni: bing.com,jp
+  skip-cert-verify: true
+- name: 🇭🇰香港 Hysteria2 10
+  type: hysteria2
+  server: 152.32.254.68
+  port: 5010
+  password: eBTe6Ax2pUts8oMEWoYVDfnSlHfkLffQ
+  sni: 127.0.0.1
+  skip-cert-verify: true
+  obfs: salamander
+  obfs-password: 7M4RXPFcQyQEGbkxBPfXo4bilMhCW2U9
+- name: 🇰🇷韩国 Hysteria2 11
+  type: hysteria2
+  server: 132.226.226.189
+  port: 50160
+  password: 1671a252e2a97dc2bda4e515475931da
+  sni: www.bing.com
+  skip-cert-verify: true
+- name: 🇦🇺澳大利亚 Hysteria2 12
+  type: hysteria2
+  server: 159.13.55.48
+  port: 20000
+  password: b42d90fa667942aebc734d60
+  sni: hy2-au2.whuiy.xyz
+  obfs: salamander
+  obfs-password: b42d90fa667942aebc734d60
+  skip-cert-verify: true
+- name: 🇩🇪德国 Hysteria2 13
+  type: hysteria2
+  server: 179.61.138.145
+  port: 36264
+  password: vpnJEY
+  sni: de2.jey.cc.cd
+  skip-cert-verify: true
+  obfs: salamander
+  obfs-password: Telegram@vpnjey
+- name: 🇳🇱荷兰 Hysteria2 14
+  type: hysteria2
+  server: 31.56.184.37
+  port: 37447
+  password: 4e6e5846-ba8a-4282-8ba4-83f7512ea07a
+  sni: sin.wolfrzb.com
+  skip-cert-verify: true
+- name: VLESS-WS 01
+  client-fingerprint: qq
+  network: ws
+  port: 2087
+  server: fu.baiproxy.us.ci
+  sub_tag: B004-260618
+  tls: true
+  type: vless
+  udp: true
+  uuid: 55d9ec38-1b8a-454b-981a-6acfe8f56d8c
+  ws-opts:
+    headers:
+      Host: fu.baiproxy.us.ci
+      User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
+        Gecko) Chrome/51.0.2704.106 Safari/537.36
+    path: /
+    early-data-header-name: Sec-WebSocket-Protocol
+    max-early-data: 2560
+  xudp: true
+  packet-encoding: xudp
+  servername: fu.baiproxy.us.ci
+  skip-cert-verify: true
+- type: vless
+  name: 🇬🇧英国 VLESS-WS 02
+  server: 91.193.58.93
+  port: 443
+  uuid: 9419f782-b18e-4c4b-ae95-a7a279fd021f
+  udp: true
+  tls: true
+  servername: jamph131-1228.pages.dev
+  sni: jamph131-1228.pages.dev
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: Telegram-WangCai2🇨🇳
+    headers:
+      Host: jamph131-1228.pages.dev
+- name: 🇨🇦加拿大 VLESS-WS 03
+  type: vless
+  server: 188.114.98.0
+  port: 443
+  uuid: 55d9ec38-1b8a-454b-981a-6acfe8f56d8c
+  network: ws
+  tls: true
+  udp: true
+  client-fingerprint: unsafe
+  servername: fu.baiproxy.us.ci
+  alpn:
+  - http/1.1
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: fu.baiproxy.us.ci
+  skip-cert-verify: true
+- name: 🇪🇸西班牙 VLESS-WS 04
+  type: vless
+  server: 185.18.250.2
+  port: 443
+  uuid: af3631e1-b5ca-430c-8d1c-bf6ea25041f4
+  network: ws
+  tls: true
+  udp: true
+  client-fingerprint: chrome
+  servername: worker3.fotatoc62553.workers.dev
+  ws-opts:
+    path: /zswehufy9lc7zgdp
+    headers:
+      Host: worker3.fotatoc62553.workers.dev
+  skip-cert-verify: true
+- name: 🇪🇸西班牙 VLESS-WS 05
+  type: vless
+  server: 185.18.250.2
+  port: 443
+  uuid: e7678bcb-be0c-4275-aa1d-6298324a003e
+  network: ws
+  tls: true
+  udp: true
+  client-fingerprint: firefox
+  servername: worker3.cidayo573832.workers.dev
+  ws-opts:
+    path: /ZSwEHuFy9lC7zgDp
+    headers:
+      Host: worker3.cidayo573832.workers.dev
+  skip-cert-verify: true
+- type: vless
+  name: 🇬🇧英国 VLESS-WS 06
+  server: 91.193.58.141
+  port: 443
+  uuid: 9419f782-b18e-4c4b-ae95-a7a279fd021f
+  udp: true
+  tls: true
+  servername: jamph131-1228.pages.dev
+  sni: jamph131-1228.pages.dev
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: Telegram-WangCai2🇨🇳
+    headers:
+      Host: jamph131-1228.pages.dev
+- type: vless
+  name: 🇬🇧英国 VLESS-WS 07
+  server: 91.193.58.117
+  port: 443
+  uuid: 9419f782-b18e-4c4b-ae95-a7a279fd021f
+  udp: true
+  tls: true
+  servername: jamph131-1228.pages.dev
+  sni: jamph131-1228.pages.dev
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: Telegram-WangCai2🇨🇳
+    headers:
+      Host: jamph131-1228.pages.dev
+- name: 🇪🇸西班牙 VLESS-WS 08
+  type: vless
+  server: 185.18.250.2
+  port: 443
+  uuid: b792e0ce-39c4-4d50-b83f-9080139bf3e0
+  network: ws
+  tls: true
+  udp: true
+  client-fingerprint: firefox
+  servername: worker3.najefe48575.workers.dev
+  ws-opts:
+    path: /ZSwEHuFy9lC7zgDp
+    headers:
+      Host: worker3.najefe48575.workers.dev
+  skip-cert-verify: true
+- name: VLESS-WS 09
+  type: vless
+  server: aws25-1c33.ir-learn.com
+  port: 443
+  uuid: a3a26b69-84b3-4355-af99-64962794f5e3
+  network: ws
+  tls: true
+  udp: true
+  client-fingerprint: chrome
+  servername: aws25-1c33.ir-learn.com
+  alpn:
+  - http/1.1
+  ws-opts:
+    path: /Cpanel/Api/Logs/key=k8cw23t17jcly5pszjw7f1uf073k8cvpihnbfbxftsvaludehjobffxeuqnebd9s
+  skip-cert-verify: true
+- type: vless
+  name: 🇬🇧英国 VLESS-WS 10
+  server: 91.193.58.195
+  port: 443
+  uuid: 9419f782-b18e-4c4b-ae95-a7a279fd021f
+  udp: true
+  tls: true
+  servername: jamph131-1228.pages.dev
+  sni: jamph131-1228.pages.dev
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: Telegram-WangCai2🇨🇳
+    headers:
+      Host: jamph131-1228.pages.dev
+- name: VLESS-WS 11
+  type: vless
+  server: aws52-f20e.ir-learn.com
+  port: 443
+  uuid: 2818bf9f-edde-4fe2-aeb0-dd76ab33abb5
+  network: ws
+  tls: true
+  udp: true
+  client-fingerprint: chrome
+  servername: aws52-f20e.ir-learn.com
+  alpn:
+  - http/1.1
+  ws-opts:
+    path: /Cpanel/Api/Logs/key=ia27a37ly3zhw4mimwjrbihd380fq704xnto3kdu6g4xk1d4gm5fe8e82k41me1q
+  skip-cert-verify: true
+- name: 🇺🇸美国 VLESS-WS 12
+  type: vless
+  server: 3.19.178.72
+  port: 443
+  uuid: 57c405e5-814d-428a-b039-86c1d5a2ea36
+  network: ws
+  tls: true
+  udp: true
+  client-fingerprint: chrome
+  servername: aws79-5734.ir-learn.com
+  alpn:
+  - http/1.1
+  ws-opts:
+    path: /Cpanel/Api/Logs/key=dn0y3998efafvbtn02ldk0i10w876sl8wmb9w4ufthwcx1qv38cdrh2utbqzwpvh
+  skip-cert-verify: true
+- name: VLESS-WS 13
+  type: vless
+  server: aws21-d83b.ir-learn.com
+  port: 443
+  uuid: f08dd7d5-13d4-4bfa-9796-248feb4d1796
+  network: ws
+  tls: true
+  udp: true
+  client-fingerprint: chrome
+  servername: aws21-d83b.ir-learn.com
+  alpn:
+  - http/1.1
+  ws-opts:
+    path: /Cpanel/Api/Logs/key=42hmzzz2v1kyfm8bfyhl8vmo8g4969y3upt3qkqvxzbv7lots91lap980apo24b2
+  skip-cert-verify: true
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  name: 🇺🇸美国 VLESS-WS 14
+  network: ws
+  port: 443
+  server: 172.66.0.172
+  servername: xx.jimobenpao.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  ws-opts:
+    headers:
+      Host: xx.jimobenpao.com
+    path: /
+  skip-cert-verify: true
+- name: VLESS-WS 15
+  type: vless
+  server: aws48-a255.ir-learn.com
+  port: 443
+  uuid: 96ef3729-5154-4be4-a050-92e7f1d7088e
+  network: ws
+  tls: true
+  udp: true
+  client-fingerprint: chrome
+  servername: aws48-a255.ir-learn.com
+  alpn:
+  - http/1.1
+  ws-opts:
+    path: /Cpanel/Api/Logs/key=r8324wmvfdr2r5jzl5sd0dhxwu19h6dlpdw3xztiay6crnxjsblm2wo6bhhryulu
+  skip-cert-verify: true
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  name: 🇨🇦加拿大 VLESS-WS 16
+  network: ws
+  port: 443
+  server: 162.159.153.209
+  servername: xx.jimobenpao.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  ws-opts:
+    headers:
+      Host: xx.jimobenpao.com
+    path: /
+  skip-cert-verify: true
+- name: 🇨🇦加拿大 VLESS-WS 17
+  type: vless
+  server: 15.175.80.35
+  port: 443
+  uuid: 7ef2cdb8-c2c2-48d3-aa4a-614eb0b02d72
+  network: ws
+  tls: true
+  udp: true
+  client-fingerprint: chrome
+  servername: aws75-bc96.ir-learn.com
+  alpn:
+  - http/1.1
+  ws-opts:
+    path: /Cpanel/Api/Logs/key=foex3y6v75h90k6t2m7swvtgs29gu2ujk7vyr18sj26qj3oyx1vb8qyx58bw9yu6
+  skip-cert-verify: true
+- name: VLESS-WS 18
+  type: vless
+  server: www.wto.org
+  port: 443
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  network: ws
+  tls: true
+  udp: true
+  client-fingerprint: chrome
+  servername: xx.jimobenpao.com
+  alpn:
+  - http/1.1
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: xx.jimobenpao.com
+  skip-cert-verify: true
+- name: VLESS-WS 19
+  type: vless
+  server: quasarzone.com
+  port: 443
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  network: ws
+  tls: true
+  udp: true
+  client-fingerprint: chrome
+  servername: xx.jimobenpao.com
+  alpn:
+  - http/1.1
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: xx.jimobenpao.com
+  skip-cert-verify: true
+- name: VLESS-WS 20
+  type: vless
+  server: aws18-b40e.ir-learn.com
+  port: 443
+  uuid: 1966b41c-2b1d-4377-96b4-be1fcf9d7adf
+  network: ws
+  tls: true
+  udp: true
+  client-fingerprint: chrome
+  servername: aws18-b40e.ir-learn.com
+  alpn:
+  - http/1.1
+  ws-opts:
+    path: /Cpanel/Api/Logs/key=0i1g2k5967pft1o6e2822fmv7edbdlr5y41ikxu3f0abqebej5xweuvlntkf1g22
+  skip-cert-verify: true
+- name: VLESS-WS 21
+  type: vless
+  server: aws36-dec3.ir-learn.com
+  port: 443
+  uuid: 9015c509-fcfe-46b9-b417-cebac4a0273b
+  network: ws
+  tls: true
+  udp: true
+  client-fingerprint: chrome
+  servername: aws36-dec3.ir-learn.com
+  alpn:
+  - http/1.1
+  ws-opts:
+    path: /Cpanel/Api/Logs/key=ai6vmhp33s654tgkqkt6iswsb1v3p4my2ootmzy8tpuo7wuxc5j18t30a5aldjud
+  skip-cert-verify: true
+- name: 🇺🇸美国 VLESS-WS 22
+  type: vless
+  server: 104.18.125.141
+  port: 443
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  udp: true
+  tls: true
+  servername: xx.jimobenpao.com
+  client-fingerprint: chrome
+  alpn:
+  - http/1.1
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: xx.jimobenpao.com
+  skip-cert-verify: true
+- name: 🇺🇸美国 VLESS-WS 23
+  type: vless
+  server: 44.227.253.200
+  port: 443
+  uuid: 1439cc9b-8906-45fc-aff0-205df9826cdf
+  network: ws
+  tls: true
+  udp: true
+  client-fingerprint: chrome
+  servername: aws99-11a7.ir-learn.com
+  alpn:
+  - http/1.1
+  ws-opts:
+    path: /Cpanel/Api/Logs/key=lnspu70n21dxyww3i8ka654tpw7fl9i5u5fwsx585nm1fg7m3ndp60rnobzbqgl0
+  skip-cert-verify: true
+- name: VLESS-WS 24
+  type: vless
+  server: bestcf.030101.xyz
+  port: 443
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  udp: true
+  tls: true
+  servername: xx.jimobenpao.com
+  client-fingerprint: chrome
+  alpn:
+  - http/1.1
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: xx.jimobenpao.com
+  skip-cert-verify: true
+- name: 🇺🇸美国 VLESS-WS 25
+  type: vless
+  server: 104.18.99.69
+  port: 443
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  udp: true
+  tls: true
+  servername: xx.jimobenpao.com
+  client-fingerprint: chrome
+  alpn:
+  - http/1.1
+  network: ws
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: xx.jimobenpao.com
+  skip-cert-verify: true
+- name: VLESS-WS 26
+  type: vless
+  server: aws27-a0b2.ir-learn.com
+  port: 443
+  uuid: 535dc4e2-6a46-423e-9dd8-256fbd31d1c6
+  network: ws
+  tls: true
+  udp: true
+  client-fingerprint: chrome
+  servername: aws27-a0b2.ir-learn.com
+  alpn:
+  - http/1.1
+  ws-opts:
+    path: /Cpanel/Api/Logs/key=qy790m4udxr3zizd2jr4b3wit3n2cvwa7oqpyvn4a43sojmxeggxy1s1m0x1si60
+  skip-cert-verify: true
+- name: 🇺🇸美国 VLESS-WS 27
+  type: vless
+  server: 104.18.93.7
+  port: 443
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  udp: true
+  tls: true
+  servername: xx.jimobenpao.com
+  client-fingerprint: chrome
+  alpn:
+  - http/1.1
+  network: ws
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: xx.jimobenpao.com
+  skip-cert-verify: true
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  name: VLESS-WS 28
+  network: ws
+  port: 443
+  server: www.hltv.org
+  servername: xx.jimobenpao.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  ws-opts:
+    headers:
+      Host: xx.jimobenpao.com
+    path: /
+  skip-cert-verify: true
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  name: 🇺🇸美国 VLESS-WS 29
+  network: ws
+  port: 443
+  server: 104.17.139.125
+  servername: xx.jimobenpao.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  ws-opts:
+    headers:
+      Host: xx.jimobenpao.com
+    path: /
+  skip-cert-verify: true
+- name: 🇳🇱荷兰 VLESS-WS 30
+  type: vless
+  server: 188.164.248.18
+  port: 443
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  udp: true
+  tls: true
+  servername: xx.jimobenpao.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: xx.jimobenpao.com
+  skip-cert-verify: true
+- type: trojan
+  name: 🇺🇸美国 Trojan-WS 01
+  server: 104.21.13.111
+  port: 443
+  password: SvCfTrojanbcdd0a945ddc
+  udp: true
+  tls: true
+  servername: proxy.csctvawtfagent.com
+  sni: proxy.csctvawtfagent.com
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /trojan-cf
+    headers:
+      Host: proxy.csctvawtfagent.com
+- name: 🇺🇸美国 VMess-WS 01
+  type: vmess
+  server: 172.64.229.21
+  port: 443
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  alterId: 0
+  cipher: auto
+  network: ws
+  tls: true
+  udp: true
+  servername: vmess.lbw666.dpdns.org
+  ws-opts:
+    path: /ws?ed=2048
+    headers:
+      Host: vmess.lbw666.dpdns.org
+  skip-cert-verify: true
+- name: VMess-WS 02
+  alpn:
+  - ''
+  alterId: 0
+  cipher: auto
+  network: ws
+  port: 443
+  server: cf.090227.xyz
+  skip-cert-verify: false
+  sub_tag: B004-260618
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  ws-opts:
+    early-data-header-name: Sec-WebSocket-Protocol
+    headers:
+      Host: vmess.lbw666.dpdns.org
+    max-early-data: 2048
+    path: /ws
+  xudp: true
+  packet-encoding: xudp
+  servername: vmess.lbw666.dpdns.org
+- name: VMess-WS 03
+  type: vmess
+  server: openai.com
+  port: 443
+  uuid: e6b39bae-ee37-4565-b8af-8bb35189013b
+  alterId: 0
+  cipher: aes-128-gcm
+  network: ws
+  tls: true
+  udp: true
+  servername: raising-brunette-pointing-orbit.trycloudflare.com
+  ws-opts:
+    path: /e6b39bae-ee37-4565-b8af-8bb35189013b-vmess
+    headers:
+      Host: raising-brunette-pointing-orbit.trycloudflare.com
+  skip-cert-verify: true
+- name: 🇺🇸美国 VMess-WS 04
+  type: vmess
+  server: 104.21.7.133
+  port: 443
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  alterId: 0
+  cipher: auto
+  network: ws
+  tls: true
+  udp: true
+  servername: vmess.lbw666.dpdns.org
+  ws-opts:
+    path: /ws
+    headers:
+      Host: vmess.lbw666.dpdns.org
+  skip-cert-verify: true
+proxy-groups:
+- name: 节点选择
+  type: select
+  proxies:
+  - 自动选择
+  - 🇺🇸美国 Reality 01
+  - 🇺🇸美国 Reality 02
+  - 🇺🇸美国 Reality 03
+  - 🇺🇸美国 Reality 04
+  - 🇺🇸美国 Reality 05
+  - 🇺🇸美国 Reality 06
+  - 🇺🇸美国 Reality 07
+  - 🇺🇸美国 Reality 08
+  - 🇺🇸美国 Reality 09
+  - 🇺🇸美国 Reality 10
+  - 🇺🇸美国 Reality 11
+  - 🇺🇸美国 Reality 12
+  - 🇺🇸美国 Reality 13
+  - 🇺🇸美国 Reality 14
+  - 🇺🇸美国 Reality 15
+  - 🇺🇸美国 Reality 16
+  - 🇺🇸美国 Reality 17
+  - 🇺🇸美国 Reality 18
+  - 🇺🇸美国 Reality 19
+  - 🇺🇸美国 Reality 20
+  - 🇺🇸美国 Reality 21
+  - 🇺🇸美国 Reality 22
+  - 🇺🇸美国 Reality 23
+  - 🇺🇸美国 Reality 24
+  - 🇺🇸美国 Reality 25
+  - 🇺🇸美国 Reality 26
+  - 🇺🇸美国 Reality 27
+  - 🇺🇸美国 Reality 28
+  - 🇺🇸美国 Reality 29
+  - 🇺🇸美国 Reality 30
+  - 🇺🇸美国 Reality 31
+  - 🇺🇸美国 Hysteria2 01
+  - 🇺🇸美国 Hysteria2 02
+  - 🇳🇱荷兰 Hysteria2 03
+  - 🇳🇱荷兰 Hysteria2 04
+  - 🇳🇱荷兰 Hysteria2 05
+  - 🇵🇱波兰 Hysteria2 06
+  - 🇺🇸美国 Hysteria2 07
+  - 🇨🇭瑞士 Hysteria2 08
+  - 🇯🇵日本 Hysteria2 09
+  - 🇭🇰香港 Hysteria2 10
+  - 🇰🇷韩国 Hysteria2 11
+  - 🇦🇺澳大利亚 Hysteria2 12
+  - 🇩🇪德国 Hysteria2 13
+  - 🇳🇱荷兰 Hysteria2 14
+  - VLESS-WS 01
+  - 🇬🇧英国 VLESS-WS 02
+  - 🇨🇦加拿大 VLESS-WS 03
+  - 🇪🇸西班牙 VLESS-WS 04
+  - 🇪🇸西班牙 VLESS-WS 05
+  - 🇬🇧英国 VLESS-WS 06
+  - 🇬🇧英国 VLESS-WS 07
+  - 🇪🇸西班牙 VLESS-WS 08
+  - VLESS-WS 09
+  - 🇬🇧英国 VLESS-WS 10
+  - VLESS-WS 11
+  - 🇺🇸美国 VLESS-WS 12
+  - VLESS-WS 13
+  - 🇺🇸美国 VLESS-WS 14
+  - VLESS-WS 15
+  - 🇨🇦加拿大 VLESS-WS 16
+  - 🇨🇦加拿大 VLESS-WS 17
+  - VLESS-WS 18
+  - VLESS-WS 19
+  - VLESS-WS 20
+  - VLESS-WS 21
+  - 🇺🇸美国 VLESS-WS 22
+  - 🇺🇸美国 VLESS-WS 23
+  - VLESS-WS 24
+  - 🇺🇸美国 VLESS-WS 25
+  - VLESS-WS 26
+  - 🇺🇸美国 VLESS-WS 27
+  - VLESS-WS 28
+  - 🇺🇸美国 VLESS-WS 29
+  - 🇳🇱荷兰 VLESS-WS 30
+  - 🇺🇸美国 Trojan-WS 01
+  - 🇺🇸美国 VMess-WS 01
+  - VMess-WS 02
+  - VMess-WS 03
+  - 🇺🇸美国 VMess-WS 04
+- name: 自动选择
+  type: url-test
+  proxies:
+  - 🇺🇸美国 Reality 01
+  - 🇺🇸美国 Reality 02
+  - 🇺🇸美国 Reality 03
+  - 🇺🇸美国 Reality 04
+  - 🇺🇸美国 Reality 05
+  - 🇺🇸美国 Reality 06
+  - 🇺🇸美国 Reality 07
+  - 🇺🇸美国 Reality 08
+  - 🇺🇸美国 Reality 09
+  - 🇺🇸美国 Reality 10
+  - 🇺🇸美国 Reality 11
+  - 🇺🇸美国 Reality 12
+  - 🇺🇸美国 Reality 13
+  - 🇺🇸美国 Reality 14
+  - 🇺🇸美国 Reality 15
+  - 🇺🇸美国 Reality 16
+  - 🇺🇸美国 Reality 17
+  - 🇺🇸美国 Reality 18
+  - 🇺🇸美国 Reality 19
+  - 🇺🇸美国 Reality 20
+  - 🇺🇸美国 Reality 21
+  - 🇺🇸美国 Reality 22
+  - 🇺🇸美国 Reality 23
+  - 🇺🇸美国 Reality 24
+  - 🇺🇸美国 Reality 25
+  - 🇺🇸美国 Reality 26
+  - 🇺🇸美国 Reality 27
+  - 🇺🇸美国 Reality 28
+  - 🇺🇸美国 Reality 29
+  - 🇺🇸美国 Reality 30
+  - 🇺🇸美国 Reality 31
+  - 🇺🇸美国 Hysteria2 01
+  - 🇺🇸美国 Hysteria2 02
+  - 🇳🇱荷兰 Hysteria2 03
+  - 🇳🇱荷兰 Hysteria2 04
+  - 🇳🇱荷兰 Hysteria2 05
+  - 🇵🇱波兰 Hysteria2 06
+  - 🇺🇸美国 Hysteria2 07
+  - 🇨🇭瑞士 Hysteria2 08
+  - 🇯🇵日本 Hysteria2 09
+  - 🇭🇰香港 Hysteria2 10
+  - 🇰🇷韩国 Hysteria2 11
+  - 🇦🇺澳大利亚 Hysteria2 12
+  - 🇩🇪德国 Hysteria2 13
+  - 🇳🇱荷兰 Hysteria2 14
+  - VLESS-WS 01
+  - 🇬🇧英国 VLESS-WS 02
+  - 🇨🇦加拿大 VLESS-WS 03
+  - 🇪🇸西班牙 VLESS-WS 04
+  - 🇪🇸西班牙 VLESS-WS 05
+  - 🇬🇧英国 VLESS-WS 06
+  - 🇬🇧英国 VLESS-WS 07
+  - 🇪🇸西班牙 VLESS-WS 08
+  - VLESS-WS 09
+  - 🇬🇧英国 VLESS-WS 10
+  - VLESS-WS 11
+  - 🇺🇸美国 VLESS-WS 12
+  - VLESS-WS 13
+  - 🇺🇸美国 VLESS-WS 14
+  - VLESS-WS 15
+  - 🇨🇦加拿大 VLESS-WS 16
+  - 🇨🇦加拿大 VLESS-WS 17
+  - VLESS-WS 18
+  - VLESS-WS 19
+  - VLESS-WS 20
+  - VLESS-WS 21
+  - 🇺🇸美国 VLESS-WS 22
+  - 🇺🇸美国 VLESS-WS 23
+  - VLESS-WS 24
+  - 🇺🇸美国 VLESS-WS 25
+  - VLESS-WS 26
+  - 🇺🇸美国 VLESS-WS 27
+  - VLESS-WS 28
+  - 🇺🇸美国 VLESS-WS 29
+  - 🇳🇱荷兰 VLESS-WS 30
+  - 🇺🇸美国 Trojan-WS 01
+  - 🇺🇸美国 VMess-WS 01
+  - VMess-WS 02
+  - VMess-WS 03
+  - 🇺🇸美国 VMess-WS 04
+  url: https://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+rules:
+- IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
+- IP-CIDR,10.0.0.0/8,DIRECT,no-resolve
+- IP-CIDR,172.16.0.0/12,DIRECT,no-resolve
+- IP-CIDR,192.168.0.0/16,DIRECT,no-resolve
+- IP-CIDR,169.254.0.0/16,DIRECT,no-resolve
+- IP-CIDR6,::1/128,DIRECT,no-resolve
+- IP-CIDR6,fc00::/7,DIRECT,no-resolve
+- IP-CIDR6,fe80::/10,DIRECT,no-resolve
+- GEOIP,LAN,DIRECT
+- GEOIP,CN,DIRECT
+- MATCH,节点选择
