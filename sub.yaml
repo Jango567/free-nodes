@@ -20,23 +20,21 @@ dns:
 proxies:
 - name: 🇺🇸美国 Reality 01
   type: vless
-  server: 67.220.73.204
-  port: 16016
-  uuid: 814bd064-544d-4255-a070-5705c03f6da9
+  server: 173.232.182.88
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   network: tcp
   tls: true
   udp: true
-  client-fingerprint: chrome
-  servername: www.apple.com
+  client-fingerprint: random
+  servername: cloudflare.com
   flow: xtls-rprx-vision
-  alpn:
-  - h3
   reality-opts:
-    public-key: k2hPp0tTW0Da-HK94wYpSCLbuK44LfGqC2MSJIM1Ti0
-    short-id: 48050fab
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
 - name: 🇺🇸美国 Reality 02
   type: vless
-  server: 216.106.178.169
+  server: 173.232.182.115
   port: 52014
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   network: tcp
@@ -50,7 +48,7 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
 - name: 🇺🇸美国 Reality 03
   type: vless
-  server: 38.64.138.51
+  server: 173.232.182.169
   port: 52014
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   network: tcp
@@ -59,18 +57,19 @@ proxies:
   client-fingerprint: random
   servername: cloudflare.com
   flow: xtls-rprx-vision
+  skip-cert-verify: true
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
 - name: 🇺🇸美国 Reality 04
   type: vless
-  server: 67.220.73.139
+  server: 173.232.182.178
   port: 52014
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   network: tcp
   tls: true
   udp: true
-  client-fingerprint: random
+  client-fingerprint: firefox
   servername: cloudflare.com
   flow: xtls-rprx-vision
   reality-opts:
@@ -78,7 +77,21 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
 - name: 🇺🇸美国 Reality 05
   type: vless
-  server: 38.64.138.149
+  server: 173.232.182.16
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  network: tcp
+  tls: true
+  udp: true
+  client-fingerprint: random
+  servername: cloudflare.com
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇺🇸美国 Reality 06
+  type: vless
+  server: 173.232.182.151
   port: 52014
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   network: tcp
@@ -90,23 +103,9 @@ proxies:
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-- name: 🇺🇸美国 Reality 06
-  type: vless
-  server: 216.152.155.89
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  network: tcp
-  tls: true
-  udp: true
-  client-fingerprint: random
-  servername: cloudflare.com
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
 - name: 🇺🇸美国 Reality 07
   type: vless
-  server: 162.251.61.146
+  server: 173.232.182.133
   port: 52014
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   network: tcp
@@ -120,7 +119,7 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
 - name: 🇺🇸美国 Reality 08
   type: vless
-  server: 162.251.60.117
+  server: 173.232.182.43
   port: 52014
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   network: tcp
@@ -134,7 +133,7 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
 - name: 🇺🇸美国 Reality 09
   type: vless
-  server: 162.251.61.199
+  server: 173.232.182.124
   port: 52014
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   network: tcp
@@ -148,7 +147,7 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
 - name: 🇺🇸美国 Reality 10
   type: vless
-  server: 216.152.155.200
+  server: 173.232.182.7
   port: 52014
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   network: tcp
@@ -162,13 +161,13 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
 - name: 🇺🇸美国 Reality 11
   type: vless
-  server: 216.152.155.199
+  server: 173.232.182.97
   port: 52014
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   network: tcp
   tls: true
   udp: true
-  client-fingerprint: random
+  client-fingerprint: chrome
   servername: cloudflare.com
   flow: xtls-rprx-vision
   reality-opts:
@@ -176,7 +175,7 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
 - name: 🇺🇸美国 Reality 12
   type: vless
-  server: 38.128.66.93
+  server: 173.232.182.25
   port: 52014
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   network: tcp
@@ -190,7 +189,7 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
 - name: 🇺🇸美国 Reality 13
   type: vless
-  server: 216.106.178.238
+  server: 173.232.182.160
   port: 52014
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   network: tcp
@@ -204,13 +203,13 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
 - name: 🇺🇸美国 Reality 14
   type: vless
-  server: 38.64.138.146
+  server: 173.232.182.142
   port: 52014
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   network: tcp
   tls: true
   udp: true
-  client-fingerprint: chrome
+  client-fingerprint: random
   servername: cloudflare.com
   flow: xtls-rprx-vision
   reality-opts:
@@ -218,13 +217,13 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
 - name: 🇺🇸美国 Reality 15
   type: vless
-  server: 38.128.66.160
+  server: 173.232.182.79
   port: 52014
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   network: tcp
   tls: true
   udp: true
-  client-fingerprint: chrome
+  client-fingerprint: random
   servername: cloudflare.com
   flow: xtls-rprx-vision
   reality-opts:
@@ -232,35 +231,7 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
 - name: 🇺🇸美国 Reality 16
   type: vless
-  server: 38.64.138.103
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  network: tcp
-  tls: true
-  udp: true
-  client-fingerprint: random
-  servername: cloudflare.com
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- name: 🇺🇸美国 Reality 17
-  type: vless
-  server: 216.152.155.195
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  network: tcp
-  tls: true
-  udp: true
-  client-fingerprint: random
-  servername: cloudflare.com
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- name: 🇺🇸美国 Reality 18
-  type: vless
-  server: 38.64.138.224
+  server: 173.232.182.52
   port: 52014
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   network: tcp
@@ -272,9 +243,9 @@ proxies:
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-- name: 🇺🇸美国 Reality 19
+- name: 🇺🇸美国 Reality 17
   type: vless
-  server: 38.114.121.13
+  server: 173.232.182.70
   port: 52014
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   network: tcp
@@ -286,15 +257,43 @@ proxies:
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
+- name: 🇪🇪Estonia Reality 18
+  type: vless
+  server: 98.142.251.115
+  port: 443
+  uuid: 2beff321-b4f8-43f9-ad90-a78833749406
+  network: tcp
+  tls: true
+  udp: true
+  client-fingerprint: chrome
+  servername: www.ubuntu.com
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: ZvC8yC7lAmp7WPwUhcy6LLauM8O-gMmUpBh6kJQO8QA
+    short-id: f7f234377cf6af72
+- name: 🇺🇸美国 Reality 19
+  type: vless
+  server: 38.180.90.30
+  port: 443
+  uuid: d2f54800-2f9d-47e8-b358-823db05b6fb4
+  network: tcp
+  tls: true
+  udp: true
+  client-fingerprint: chrome
+  servername: www.ubuntu.com
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: 8Z0uSEL6CB7SD8HA6wcWo5g5aFugYwaeO2E8uDA4mGU
+    short-id: 1f0edd3675488f96
 - name: 🇺🇸美国 Reality 20
   type: vless
-  server: 216.106.178.140
+  server: 173.249.164.25
   port: 52014
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   network: tcp
   tls: true
   udp: true
-  client-fingerprint: random
+  client-fingerprint: firefox
   servername: cloudflare.com
   flow: xtls-rprx-vision
   reality-opts:
@@ -302,7 +301,133 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
 - name: 🇺🇸美国 Reality 21
   type: vless
-  server: 38.128.66.32
+  server: 92.113.194.16
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  network: tcp
+  tls: true
+  udp: true
+  client-fingerprint: random
+  servername: cloudflare.com
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇺🇸美国 Reality 22
+  type: vless
+  server: 173.249.164.43
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  network: tcp
+  tls: true
+  udp: true
+  client-fingerprint: chrome
+  servername: cloudflare.com
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇺🇸美国 Reality 23
+  type: vless
+  server: 173.249.164.34
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  network: tcp
+  tls: true
+  udp: true
+  client-fingerprint: firefox
+  servername: cloudflare.com
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇺🇸美国 Reality 24
+  type: vless
+  server: 173.249.164.16
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  network: tcp
+  tls: true
+  udp: true
+  client-fingerprint: chrome
+  servername: cloudflare.com
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇺🇸美国 Reality 25
+  type: vless
+  server: 173.249.164.7
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  network: tcp
+  tls: true
+  udp: true
+  client-fingerprint: chrome
+  servername: cloudflare.com
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇺🇸美国 Reality 26
+  type: vless
+  server: 92.113.194.7
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  network: tcp
+  tls: true
+  udp: true
+  client-fingerprint: random
+  servername: cloudflare.com
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇺🇸美国 Reality 27
+  type: vless
+  server: 173.249.164.52
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  network: tcp
+  tls: true
+  udp: true
+  client-fingerprint: random
+  servername: cloudflare.com
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇺🇸美国 Reality 28
+  type: vless
+  server: 45.43.192.70
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  network: tcp
+  tls: true
+  udp: true
+  client-fingerprint: random
+  servername: cloudflare.com
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇺🇸美国 Reality 29
+  type: vless
+  server: 45.43.192.25
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  network: tcp
+  tls: true
+  udp: true
+  client-fingerprint: random
+  servername: cloudflare.com
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇬🇧英国 Reality 30
+  type: vless
+  server: 176.126.192.16
   port: 52014
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   network: tcp
@@ -316,75 +441,102 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
 - name: 🇺🇸美国 Hysteria2 01
   type: hysteria2
-  server: 51.81.87.73
-  port: 2443
-  password: b652305a-0c63-4527-8cb3-0ea582076124
-  sni: rs6.freeguard.org
+  server: 129.153.202.120
+  port: 443
+  password: 7afc60e328294e377a62701d4678e4d0
+  sni: www.bing.com
   skip-cert-verify: true
 - name: 🇺🇸美国 Hysteria2 02
-  type: hysteria2
-  server: 15.204.243.106
-  port: 2443
-  password: b652305a-0c63-4527-8cb3-0ea582076124
-  sni: rs5.freeguard.org
-  skip-cert-verify: true
-- name: 🇺🇸美国 Hysteria2 03
-  type: hysteria2
-  server: 209.50.228.248
-  port: 2443
-  password: b652305a-0c63-4527-8cb3-0ea582076124
-  sni: ma2.freeguard.org
-  skip-cert-verify: true
-- name: 🇺🇸美国 Hysteria2 04
-  type: hysteria2
-  server: 23.82.99.162
-  port: 2443
-  password: b652305a-0c63-4527-8cb3-0ea582076124
-  sni: dal3.freeguard.org
-  skip-cert-verify: true
-- name: 🇺🇸美国 Hysteria2 05
-  type: hysteria2
-  server: 23.80.89.75
-  port: 2443
-  password: b652305a-0c63-4527-8cb3-0ea582076124
-  sni: la7.freeguard.org
-  skip-cert-verify: true
-- name: 🇺🇸美国 Hysteria2 06
-  type: hysteria2
-  server: 23.106.44.13
-  port: 2443
-  password: b652305a-0c63-4527-8cb3-0ea582076124
-  sni: sj5.freeguard.org
-  skip-cert-verify: true
-- name: 🇺🇸美国 Hysteria2 07
-  type: hysteria2
-  server: 179.254.94.184
-  port: 8443
-  password: 0b396097d052915ef304b40d2bda6a2d
-  sni: 179.254.94.184
-  skip-cert-verify: true
-- name: 🇺🇸美国 Hysteria2 08
   type: hysteria2
   server: 129.153.220.80
   port: 443
   password: a1af96a453698e684a4837a5112cb1b2
   sni: www.bing.com
   skip-cert-verify: true
-- name: 🇺🇸美国 Hysteria2 09
+- name: 🇺🇸美国 Hysteria2 03
   type: hysteria2
-  server: 129.153.202.120
-  port: 443
-  password: 7afc60e328294e377a62701d4678e4d0
+  server: 15.204.243.106
+  port: 2443
+  password: b652305a-0c63-4527-8cb3-0ea582076124
+  sni: rs5.freeguard.org
+  skip-cert-verify: true
+- name: 🇺🇸美国 Hysteria2 04
+  type: hysteria2
+  server: 209.50.228.248
+  port: 2443
+  password: b652305a-0c63-4527-8cb3-0ea582076124
+  sni: ma2.freeguard.org
+  skip-cert-verify: true
+- name: 🇺🇸美国 Hysteria2 05
+  type: hysteria2
+  server: 51.81.87.73
+  port: 2443
+  password: b652305a-0c63-4527-8cb3-0ea582076124
+  sni: rs6.freeguard.org
+  skip-cert-verify: true
+- name: 🇺🇸美国 Hysteria2 06
+  type: hysteria2
+  server: 16.216.65.131
+  port: 8443
+  password: 2EeD-bWmZtzgHNfxBnUGWwwBOhPym0NjGkYVqOn8dvEIuTy6
+  sni: 16.216.65.131
+  skip-cert-verify: true
+- name: 🇺🇸美国 Hysteria2 07
+  type: hysteria2
+  server: 179.254.94.184
+  port: 8443
+  password: 0b396097d052915ef304b40d2bda6a2d
   sni: www.bing.com
   skip-cert-verify: true
-- name: 🇸🇪瑞典 Hysteria2 10
+- name: 🇺🇸美国 Hysteria2 08
   type: hysteria2
-  server: 50.7.38.243
-  port: 443
-  password: d4ca9415f0eac7897472e1e5b86d2e96
-  sni: promo.betust.net
+  server: 23.82.99.162
+  port: 2443
+  password: b652305a-0c63-4527-8cb3-0ea582076124
+  sni: dal3.freeguard.org
+  skip-cert-verify: true
+- name: 🇨🇦加拿大 Hysteria2 09
+  type: hysteria2
+  server: 66.70.179.198
+  port: 8444
+  password: capadm0121188a:7GwCxrA3X6hhmf5ivbcHqNUl
+  skip-cert-verify: true
+  sni: vpn.local
+  obfs: salamander
+  obfs-password: KCxd7iT2uwrrWvLM
+- name: 🇺🇸美国 Hysteria2 10
+  type: hysteria2
+  server: 23.106.44.13
+  port: 2443
+  password: b652305a-0c63-4527-8cb3-0ea582076124
+  sni: sj5.freeguard.org
   skip-cert-verify: true
 - name: 🇳🇱荷兰 Hysteria2 11
+  type: hysteria2
+  server: 172.233.38.91
+  port: 47751
+  password: kZcIGgZ56NMs0lhYOyHoBdhTmTZoibQU
+  sni: api.push.apple.com
+  skip-cert-verify: true
+  obfs: salamander
+  obfs-password: wyoOcudctAvHXATWFq6_2dNYgOD3htWY
+- name: 🇩🇪德国 Hysteria2 12
+  type: hysteria2
+  server: 89.163.239.238
+  port: 8444
+  password: capadm541bb988:fWmRfOcUWJW7wS1SGhbAI1wv
+  skip-cert-verify: true
+  sni: vpn.local
+  obfs: salamander
+  obfs-password: 3EVwb0oCVHdstdqF
+- name: 🇺🇸美国 Hysteria2 13
+  type: hysteria2
+  server: 198.247.124.187
+  port: 23456
+  password: dongtaiwang.com
+  sni: 198.247.124.187
+  skip-cert-verify: true
+- name: 🇳🇱荷兰 Hysteria2 14
   type: hysteria2
   server: 147.45.149.88
   port: 8443
@@ -393,49 +545,72 @@ proxies:
   skip-cert-verify: true
   obfs: salamander
   obfs-password: SalamanderNL2026
-- name: 🇳🇱荷兰 Hysteria2 12
+- name: 🇳🇱荷兰 Hysteria2 15
+  type: hysteria2
+  server: 172.233.38.94
+  port: 47751
+  password: kZcIGgZ56NMs0lhYOyHoBdhTmTZoibQU
+  skip-cert-verify: true
+  sni: api.push.apple.com
+  obfs: salamander
+  obfs-password: wyoOcudctAvHXATWFq6_2dNYgOD3htWY
+- name: 🇳🇱荷兰 Hysteria2 16
   type: hysteria2
   server: 171.22.183.158
   port: 42848
   password: 04920673-035c-410d-94e4-5b1469d3fb6f
   sni: maps.google.com
   skip-cert-verify: true
-- name: 🇳🇱荷兰 Hysteria2 13
-  type: hysteria2
-  server: 130.78.30.86
-  port: 8445
-  password: fuONZkOyTqFgecj0pfrlpP12
-  sni: app.cdninkerov.ru
-  skip-cert-verify: true
-- name: 🇸🇪瑞典 Hysteria2 14
-  type: hysteria2
-  server: promo.betust.net
-  port: 443
-  password: d4ca9415f0eac7897472e1e5b86d2e96
-  sni: 127.0.0.1
-  skip-cert-verify: true
-- name: 🇳🇱荷兰 Hysteria2 15
-  type: hysteria2
-  server: 146.103.102.187
-  port: 443
-  password: 9acefc01-f649-42f8-a09e-9d62414f140b
-  sni: maps.google.com
-  skip-cert-verify: true
-- name: 🇳🇱荷兰 Hysteria2 16
+- name: 🇳🇱荷兰 Hysteria2 17
   type: hysteria2
   server: 212.34.137.105
   port: 443
   password: 9acefc01-f649-42f8-a09e-9d62414f140b
   sni: shorts.blog-forme.ru
   skip-cert-verify: true
-- name: 🇺🇸美国 Hysteria2 17
+- name: 🇳🇱荷兰 Hysteria2 18
   type: hysteria2
-  server: 16.216.65.131
-  port: 8443
-  password: 2EeD-bWmZtzgHNfxBnUGWwwBOhPym0NjGkYVqOn8dvEIuTy6
-  sni: 16.216.65.131
+  server: 130.78.30.86
+  port: 8445
+  password: fuONZkOyTqFgecj0pfrlpP12
+  sni: app.cdninkerov.ru
   skip-cert-verify: true
-- name: 🇨🇭瑞士 Hysteria2 18
+- name: 🇸🇪瑞典 Hysteria2 19
+  type: hysteria2
+  server: 50.7.38.243
+  port: 443
+  password: d4ca9415f0eac7897472e1e5b86d2e96
+  sni: promo.betust.net
+  skip-cert-verify: true
+- name: 🇩🇪德国 Hysteria2 20
+  type: hysteria2
+  server: 45.132.245.195
+  port: 57733
+  password: f50c6965-df53-46fb-8015-bb7633af6835
+  sni: qq.edgeo.site
+  skip-cert-verify: true
+- name: 🇬🇧英国 Hysteria2 21
+  type: hysteria2
+  server: 23.81.37.216
+  port: 2443
+  password: b652305a-0c63-4527-8cb3-0ea582076124
+  sni: wa.freeguard.org
+  skip-cert-verify: true
+- name: 🇯🇵日本 Hysteria2 22
+  type: hysteria2
+  server: 129.225.181.46
+  port: 8443
+  password: oracle_hy2_pass_2026
+  sni: bing.com,jp
+  skip-cert-verify: true
+- name: 🇨🇭瑞士 Hysteria2 23
+  type: hysteria2
+  server: 140.238.213.114
+  port: 50160
+  password: 84a506ca5aca505696a454d828420b3f
+  sni: www.bing.com
+  skip-cert-verify: true
+- name: 🇨🇭瑞士 Hysteria2 24
   type: hysteria2
   server: 152.67.75.161
   port: 443
@@ -444,588 +619,355 @@ proxies:
   skip-cert-verify: true
   obfs: salamander
   obfs-password: c13f29db6a638ad2b211b9ce2669ef27
-- name: 🇺🇸美国 Hysteria2 19
+- name: 🇯🇵日本 Hysteria2 25
   type: hysteria2
-  server: 198.247.124.187
-  port: 23456
-  password: dongtaiwang.com
-  sni: 198.247.124.187
+  server: hy2.kipfel.dev
+  port: 33000
+  password: 21a94b87-449a-4542-8537-af5f97599d5b
+  sni: 127.0.0.1
   skip-cert-verify: true
-- name: 🇩🇪德国 Hysteria2 20
+- name: 🇸🇪瑞典 Hysteria2 26
   type: hysteria2
-  server: 195.128.101.253
-  port: 2443
-  password: b652305a-0c63-4527-8cb3-0ea582076124
-  sni: ka2.freeguard.org
-  skip-cert-verify: true
-- name: 🇩🇪德国 Hysteria2 21
-  type: hysteria2
-  server: 45.132.245.195
-  port: 57733
-  password: f50c6965-df53-46fb-8015-bb7633af6835
-  sni: qq.edgeo.site
-  skip-cert-verify: true
-- name: 🇺🇸美国 VLESS-WS 01
-  type: vless
-  server: 104.16.82.253
-  port: 2087
-  uuid: d21d1bf2-206a-41c6-a40c-49bdd1f6f3be
-  network: ws
-  tls: true
-  udp: true
-  client-fingerprint: chrome
-  servername: net-bridge-c9d0c4-gw.prod-relay-3c3937.workers.dev
-  alpn:
-  - http/1.1
-  ws-opts:
-    path: /c216a10ece89acba?ed=2560
-    headers:
-      Host: net-bridge-c9d0c4-gw.prod-relay-3c3937.workers.dev
-  skip-cert-verify: true
-- name: 🇺🇸美国 VLESS-WS 02
-  type: vless
-  server: 104.17.3.81
+  server: promo.betust.net
   port: 443
-  uuid: fc60147e-76b8-4bc5-b691-90b2da79e3d2
+  password: d4ca9415f0eac7897472e1e5b86d2e96
+  sni: 127.0.0.1
+  skip-cert-verify: true
+- name: 🇸🇬新加坡 Hysteria2 27
+  type: hysteria2
+  server: 138.2.73.238
+  port: 50160
+  password: f87376e17da040ed04c9665ce8972930
+  sni: 138.2.73.238%2csg
+  skip-cert-verify: true
+- name: 🇫🇷法国 Hysteria2 28
+  type: hysteria2
+  server: 62.210.124.146
+  port: 22000
+  password: dongtaiwang.com
+  sni: www.microsoft.com
+  skip-cert-verify: true
+- name: 🇦🇺澳大利亚 Hysteria2 29
+  type: hysteria2
+  server: 152.67.115.203
+  port: 443
+  password: 633bc3be486b646190661ac2387c150a
+  sni: www.bing.com
+  skip-cert-verify: true
+  obfs: salamander
+  obfs-password: 850a3fb1cd33a28f12d837578ae1a2e7
+- name: 🇰🇷韩国 Hysteria2 30
+  type: hysteria2
+  server: 132.226.226.189
+  port: 50160
+  password: 1671a252e2a97dc2bda4e515475931da
+  sni: 132.226.226.189%252ckr%252ckr
+  skip-cert-verify: true
+- client-fingerprint: chrome
+  name: 🇺🇸美国 VLESS-WS 01
+  network: ws
+  port: 443
+  server: 151.101.161.242
+  servername: barbered-mattocks.video-streams.org
+  tls: true
+  type: vless
+  udp: true
+  uuid: d2285863-72f2-4ba5-8046-21f5066877ab
+  ws-opts:
+    headers:
+      Host: barbered-mattocks.video-streams.org
+    path: /ws
+  skip-cert-verify: true
+- name: 🇨🇦加拿大 VLESS-WS 02
+  type: vless
+  server: 151.101.1.242
+  port: 443
+  uuid: d2285863-72f2-4ba5-8046-21f5066877ab
   network: ws
   tls: true
   udp: true
-  client-fingerprint: chrome
-  servername: nautica-cff.kloningstrife002.workers.dev
+  client-fingerprint: firefox
+  servername: anecdotal-part.video-streams.org
   ws-opts:
-    path: /47.74.254.191-8900
+    path: /ws
     headers:
-      Host: nautica-cff.kloningstrife002.workers.dev
+      Host: anecdotal-part.video-streams.org
   skip-cert-verify: true
 - name: 🇺🇸美国 VLESS-WS 03
   type: vless
-  server: 172.66.157.141
-  port: 2083
-  uuid: d21d1bf2-206a-41c6-a40c-49bdd1f6f3be
+  server: adheres-scruple.quick-cdn.net
+  port: 443
+  uuid: d2285863-72f2-4ba5-8046-21f5066877ab
   network: ws
   tls: true
   udp: true
   client-fingerprint: chrome
-  servername: net-bridge-c9d0c4-gw.prod-relay-3c3937.workers.dev
+  servername: adheres-scruple.quick-cdn.net
   alpn:
   - http/1.1
   ws-opts:
-    path: /c216a10ece89acba?ed=2560
+    path: /ws
     headers:
-      Host: net-bridge-c9d0c4-gw.prod-relay-3c3937.workers.dev
+      Host: adheres-scruple.quick-cdn.net
   skip-cert-verify: true
 - name: 🇺🇸美国 VLESS-WS 04
   type: vless
-  server: 104.27.127.133
-  port: 2083
-  uuid: d21d1bf2-206a-41c6-a40c-49bdd1f6f3be
+  server: piracy-android.video-streams.org
+  port: 443
+  uuid: d2285863-72f2-4ba5-8046-21f5066877ab
   network: ws
   tls: true
   udp: true
   client-fingerprint: chrome
-  servername: net-bridge-c9d0c4-gw.prod-relay-3c3937.workers.dev
+  servername: piracy-android.video-streams.org
+  alpn:
+  - http/1.1
   ws-opts:
-    path: /c216a10ece89acba?ed=2560
+    path: /ws
     headers:
-      Host: net-bridge-c9d0c4-gw.prod-relay-3c3937.workers.dev
+      Host: piracy-android.video-streams.org
   skip-cert-verify: true
-- name: 🇨🇷Costa Rica VLESS-WS 05
+- name: 🇺🇸美国 VLESS-WS 05
   type: vless
-  server: 190.93.245.187
-  port: 8443
-  uuid: b2853d19-fada-44dc-8d44-967d1af122e0
+  server: imaginary-warren.video-streams.org
+  port: 443
+  uuid: d2285863-72f2-4ba5-8046-21f5066877ab
   network: ws
   tls: true
   udp: true
   client-fingerprint: chrome
-  servername: wqa3miojjr8fyozhiui--su3-ucg1gdx.pages.dev
+  servername: imaginary-warren.video-streams.org
   ws-opts:
-    path: /eyJqdW5rIjoiZTA0TGg3eENkIiwicHJvdG9jb2wiOiJ2bCIsIm1vZGUiOiJwcmVmaXgiLCJwYW5lbElQcyI6WyJbMmEwMjo4OTg6MTQ2OjY0OjpdIl19
+    path: /ws
     headers:
-      Host: wqa3miojjr8fyozhiui--su3-ucg1gdx.pages.dev
+      Host: imaginary-warren.video-streams.org
   skip-cert-verify: true
 - name: 🇺🇸美国 VLESS-WS 06
   type: vless
-  server: 172.66.44.200
+  server: aws26-31bb.ir-learn.com
   port: 443
-  uuid: 3dc83518-4002-485e-a066-d3bbcaaa2b2e
-  network: ws
-  tls: true
-  udp: true
-  client-fingerprint: randomized
-  servername: K9-85J.paGEs.Dev
-  ws-opts:
-    path: /1WWzkWgNslKTcceU?ed=2560
-    headers:
-      Host: k9-85j.pages.dev
-  skip-cert-verify: true
-- name: 🇺🇸美国 VLESS-WS 07
-  type: vless
-  server: www.buydomains.com
-  port: 443
-  uuid: 4d945644-69ab-47e0-98b3-d43a6313135d
+  uuid: 61d7b154-0477-475c-9a3c-bb5947ffad55
   network: ws
   tls: true
   udp: true
   client-fingerprint: chrome
-  servername: mhox6xz96zge3qv5hisufj9b.pages.dev
+  servername: aws26-31bb.ir-learn.com
+  alpn:
+  - http/1.1
   ws-opts:
-    path: /vl/SaXqikbSPA3ImtmZKAFin?ed=2560fp=chromefp=chrome
+    path: /Cpanel/Api/Logs/key=liodfjh5z6sct8q5vtfstmyphcbpugn4luykgiyf4c9sah378e4egolt19xu3o5g
+  skip-cert-verify: true
+- name: 🇨🇦加拿大 VLESS-WS 07
+  type: vless
+  server: 151.101.129.242
+  port: 443
+  uuid: d2285863-72f2-4ba5-8046-21f5066877ab
+  network: ws
+  tls: true
+  udp: true
+  client-fingerprint: firefox
+  servername: joyfuller-altruists.quick-cdn.net
+  ws-opts:
+    path: /ws
     headers:
-      Host: mhox6xz96zge3qv5hisufj9b.pages.dev
+      Host: joyfuller-altruists.quick-cdn.net
   skip-cert-verify: true
 - name: 🇺🇸美国 VLESS-WS 08
   type: vless
-  server: 172.67.75.172
+  server: 100.62.176.71
   port: 443
-  uuid: 386d67dc-bf88-49fd-a570-301cbb013a33
+  uuid: 61d7b154-0477-475c-9a3c-bb5947ffad55
   network: ws
   tls: true
   udp: true
   client-fingerprint: chrome
-  servername: 9t94rOaC1ew8n93SdrQ.pAgeS.DEV
+  servername: aws26-31bb.ir-learn.com
   alpn:
   - http/1.1
   ws-opts:
-    path: /vl/x1qQUZWxHs5IRVeRUjz7AteYS?ed=2560
-    headers:
-      Host: 9t94roac1ew8n93sdrq.pages.dev
+    path: /Cpanel/Api/Logs/key=liodfjh5z6sct8q5vtfstmyphcbpugn4luykgiyf4c9sah378e4egolt19xu3o5g
   skip-cert-verify: true
 - name: 🇺🇸美国 VLESS-WS 09
   type: vless
-  server: 104.20.28.233
+  server: aws25-1c33.ir-learn.com
   port: 443
-  uuid: e081da45-9fae-4687-9376-f9a6a0dbbe83
+  uuid: a3a26b69-84b3-4355-af99-64962794f5e3
   network: ws
   tls: true
   udp: true
   client-fingerprint: chrome
-  servername: e33xr.qzz.io
+  servername: aws25-1c33.ir-learn.com
+  alpn:
+  - http/1.1
   ws-opts:
-    path: /id-amz
-    headers:
-      Host: e33xr.qzz.io
+    path: /Cpanel/Api/Logs/key=k8cw23t17jcly5pszjw7f1uf073k8cvpihnbfbxftsvaludehjobffxeuqnebd9s
   skip-cert-verify: true
 - name: 🇺🇸美国 VLESS-WS 10
   type: vless
-  server: 8.47.69.6
-  port: 2083
-  uuid: d342d11e-d424-4583-b36e-524ab1f0afa4
+  server: barbered-mattocks.video-streams.org
+  port: 443
+  uuid: d2285863-72f2-4ba5-8046-21f5066877ab
   network: ws
   tls: true
   udp: true
-  client-fingerprint: edge
-  servername: newwk1.f1w.de5.net
+  client-fingerprint: chrome
+  servername: barbered-mattocks.video-streams.org
   ws-opts:
-    path: /
+    path: /ws
     headers:
-      Host: newwk1.f1w.de5.net
+      Host: barbered-mattocks.video-streams.org
   skip-cert-verify: true
 - name: 🇺🇸美国 VLESS-WS 11
   type: vless
-  server: 104.17.145.43
-  port: 2053
-  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
-  network: ws
-  tls: true
-  udp: true
-  client-fingerprint: chrome
-  servername: pilot4f8f.pages.dev
-  ws-opts:
-    path: /
-    headers:
-      Host: pilot4f8f.pages.dev
-  skip-cert-verify: true
-- name: 🇺🇸美国 VLESS-WS 12
-  type: vless
-  server: 104.18.79.242
+  server: 77.112.179.209
   port: 443
-  uuid: bb2a729c-6185-4170-8769-6f5b9f64d5b8
+  uuid: a3a26b69-84b3-4355-af99-64962794f5e3
   network: ws
   tls: true
   udp: true
   client-fingerprint: chrome
-  servername: cloud-sync-3d1512-gw.maziarkish.workers.dev
+  servername: aws25-1c33.ir-learn.com
   alpn:
   - http/1.1
   ws-opts:
-    path: /11290579a72cdb4e
-    headers:
-      Host: cloud-sync-3d1512-gw.maziarkish.workers.dev
+    path: /Cpanel/Api/Logs/key=k8cw23t17jcly5pszjw7f1uf073k8cvpihnbfbxftsvaludehjobffxeuqnebd9s
   skip-cert-verify: true
-- name: 🇺🇸美国 VLESS-WS 13
+- name: 🇨🇦加拿大 VLESS-WS 12
   type: vless
-  server: 104.27.25.196
+  server: aws21-d83b.ir-learn.com
   port: 443
-  uuid: d21d1bf2-206a-41c6-a40c-49bdd1f6f3be
+  uuid: f08dd7d5-13d4-4bfa-9796-248feb4d1796
   network: ws
   tls: true
   udp: true
   client-fingerprint: chrome
-  servername: net-bridge-c9d0c4-gw.prod-relay-3c3937.workers.dev
+  servername: aws21-d83b.ir-learn.com
+  alpn:
+  - http/1.1
   ws-opts:
-    path: /c216a10ece89acba?ed=2560
+    path: /Cpanel/Api/Logs/key=42hmzzz2v1kyfm8bfyhl8vmo8g4969y3upt3qkqvxzbv7lots91lap980apo24b2
+  skip-cert-verify: true
+- name: 🇨🇦加拿大 VLESS-WS 13
+  type: vless
+  server: 3.96.230.43
+  port: 443
+  uuid: 01a020fd-22a3-4684-9022-3df41b6b17ef
+  network: ws
+  tls: true
+  udp: true
+  client-fingerprint: chrome
+  servername: aws93-89e0.ir-learn.com
+  ws-opts:
+    path: /Cpanel/Api/Logs/key=tb3icqwbp0sb5edcfc6u6ggbsvq4hlzpfearwptb5u5gzjkzkvtc2qqd9ymsnftc
     headers:
-      Host: net-bridge-c9d0c4-gw.prod-relay-3c3937.workers.dev
+      Host: aws93-89e0.ir-learn.com
   skip-cert-verify: true
 - name: 🇺🇸美国 VLESS-WS 14
   type: vless
-  server: www.speedtest.net
-  port: 2053
-  uuid: 2b985fc4-7112-4165-af5f-a94ccaabe5f7
+  server: aws27-a0b2.ir-learn.com
+  port: 443
+  uuid: 535dc4e2-6a46-423e-9dd8-256fbd31d1c6
   network: ws
   tls: true
   udp: true
   client-fingerprint: chrome
-  servername: super-union-c1de.tyjdt4yy.workers.dev
+  servername: aws27-a0b2.ir-learn.com
   alpn:
   - http/1.1
   ws-opts:
-    path: /?ed=2048
-    headers:
-      Host: super-union-c1de.tyjdt4yy.workers.dev
+    path: /Cpanel/Api/Logs/key=qy790m4udxr3zizd2jr4b3wit3n2cvwa7oqpyvn4a43sojmxeggxy1s1m0x1si60
   skip-cert-verify: true
 - name: 🇺🇸美国 VLESS-WS 15
+  type: vless
+  server: 44.227.253.200
+  port: 443
+  uuid: 1439cc9b-8906-45fc-aff0-205df9826cdf
+  network: ws
+  tls: true
+  udp: true
+  client-fingerprint: chrome
+  servername: aws99-11a7.ir-learn.com
   alpn:
-  - h2
   - http/1.1
-  client-fingerprint: randomized
-  encryption: none
-  network: ws
+  ws-opts:
+    path: /Cpanel/Api/Logs/key=lnspu70n21dxyww3i8ka654tpw7fl9i5u5fwsx585nm1fg7m3ndp60rnobzbqgl0
+  skip-cert-verify: true
+- name: 🇨🇦加拿大 VLESS-WS 16
+  type: vless
+  server: 3.97.54.16
   port: 443
-  server: k9-85j.pages.dev
-  sub_tag: B004-260618
-  tls: true
-  type: vless
-  udp: true
-  uuid: 3dc83518-4002-485e-a066-d3bbcaaa2b2e
-  ws-opts:
-    headers:
-      Host: k9-85j.pages.dev
-      User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_10_3) AppleWebKit/537.36
-        (KHTML, like Gecko) Chrome/41.0.2272.89 Safari/537.36
-    path: /1WWzkWgNslKTcceU
-    early-data-header-name: Sec-WebSocket-Protocol
-    max-early-data: 2560
-  xudp: true
-  packet-encoding: xudp
-  servername: K9-85J.paGEs.Dev
-  skip-cert-verify: true
-- name: 🇺🇸美国 VLESS-WS 16
-  type: vless
-  server: 104.16.243.122
-  port: 2053
-  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
-  network: ws
-  tls: true
-  udp: true
-  client-fingerprint: safari
-  servername: j4mr-d9oj1at9i-8kuayba9kocwx7uzn.pages.dev
-  ws-opts:
-    path: /
-    headers:
-      Host: j4mr-d9oj1at9i-8kuayba9kocwx7uzn.pages.dev
-  skip-cert-verify: true
-- name: 🇨🇦加拿大 VLESS-WS 17
-  type: vless
-  server: saas.sin.fan
-  port: 2053
-  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
-  network: ws
-  tls: true
-  udp: true
-  client-fingerprint: android
-  servername: vp21.1145678.xyz
-  ws-opts:
-    path: /items/downloads
-    headers:
-      Host: vp21.1145678.xyz
-  skip-cert-verify: true
-- name: 🇨🇦加拿大 VLESS-WS 18
-  type: vless
-  server: 162.159.152.4
-  port: 443
-  uuid: f2a73750-3087-48ff-a763-1348c15dce68
+  uuid: f08dd7d5-13d4-4bfa-9796-248feb4d1796
   network: ws
   tls: true
   udp: true
   client-fingerprint: chrome
-  servername: rayan-007.maxima.dpdns.org
-  ws-opts:
-    path: /XIXVPN?ed=2560
-    headers:
-      Host: rayan-007.maxima.dpdns.org
-  skip-cert-verify: true
-- name: 🇺🇸美国 VLESS-WS 19
-  type: vless
-  server: 172.64.229.239
-  port: 2053
-  uuid: 24916ad0-847d-4522-9e17-f4347dee57fd
-  network: ws
-  tls: true
-  udp: true
-  client-fingerprint: random
-  servername: kv.074167.xyz
-  ws-opts:
-    path: /?ed=2560
-    headers:
-      Host: kv.074167.xyz
-  skip-cert-verify: true
-- name: 🇺🇸美国 VLESS-WS 20
-  client-fingerprint: chrome
-  network: ws
-  port: 443
-  server: 104.24.31.89
-  sub_tag: M003-260806
-  tls: true
-  type: vless
-  udp: true
-  uuid: aebe5a70-0ca3-46ce-8208-8b5bab1346ce
-  ws-opts:
-    headers:
-      Host: rayan-007.nastaran.dpdns.org
-      User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
-        Gecko) Chrome/49.0.2623.110 Safari/537.36
-    path: /
-    early-data-header-name: Sec-WebSocket-Protocol
-    max-early-data: 2560
-  xudp: true
-  packet-encoding: xudp
-  servername: rayan-007.nastaran.dpdns.org
-  skip-cert-verify: true
-- name: 🇺🇸美国 Trojan-WS 01
-  type: trojan
-  server: www.wto.org
-  port: 8443
-  password: ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f
-  udp: true
-  network: ws
-  client-fingerprint: chrome
-  sni: jiangjc.pages.dev
-  skip-cert-verify: true
-  ws-opts:
-    path: /
-    headers:
-      Host: jiangjc.pages.dev
-- name: 🇺🇸美国 Trojan-WS 02
-  type: trojan
-  server: russia.com
-  port: 443
-  password: bpb-trojan
-  udp: true
-  network: ws
-  client-fingerprint: chrome
-  sni: kargar001.pages.dev
-  ws-opts:
-    path: /tr?ed=2560
-  skip-cert-verify: true
-- name: 🇺🇸美国 Trojan-WS 03
+  servername: aws21-d83b.ir-learn.com
   alpn:
-  - h3
-  client-fingerprint: chrome
-  network: ws
-  password: bpb-trojan
-  port: 443
-  server: 104.26.4.57
-  skip-cert-verify: false
-  sni: kargar001.pages.dev
-  sub_tag: B004-260618
-  type: trojan
-  udp: true
+  - http/1.1
   ws-opts:
-    headers:
-      User-Agent: Mozilla/5.0 (Windows NT 6.1) AppleWebKit/537.36 (KHTML, like Gecko)
-        Chrome/70.0.3538.102 Safari/537.36
-    path: /tr
-    early-data-header-name: Sec-WebSocket-Protocol
-    max-early-data: 2560
-- name: 🇺🇸美国 Trojan-WS 04
+    path: /Cpanel/Api/Logs/key=42hmzzz2v1kyfm8bfyhl8vmo8g4969y3upt3qkqvxzbv7lots91lap980apo24b2
+  skip-cert-verify: true
+- name: 🇺🇸美国 VLESS-WS 17
+  type: vless
+  server: 54.148.89.32
+  port: 443
+  uuid: 535dc4e2-6a46-423e-9dd8-256fbd31d1c6
+  network: ws
+  tls: true
+  udp: true
+  client-fingerprint: chrome
+  servername: aws27-a0b2.ir-learn.com
   alpn:
-  - h3
+  - http/1.1
+  ws-opts:
+    path: /Cpanel/Api/Logs/key=qy790m4udxr3zizd2jr4b3wit3n2cvwa7oqpyvn4a43sojmxeggxy1s1m0x1si60
+  skip-cert-verify: true
+- alpn:
+  - http/1.1
   client-fingerprint: chrome
+  name: 🇺🇸美国 VLESS-WS 18
   network: ws
-  password: bpb-trojan
   port: 443
-  server: 172.67.71.122
-  skip-cert-verify: false
-  sni: kargar001.pages.dev
-  sub_tag: B004-260618
-  type: trojan
+  server: 140.248.145.242
+  servername: piracy-android.video-streams.org
+  tls: true
+  type: vless
   udp: true
+  uuid: d2285863-72f2-4ba5-8046-21f5066877ab
   ws-opts:
     headers:
-      User-Agent: Mozilla/5.0 (Windows NT 6.1) AppleWebKit/537.36 (KHTML, like Gecko)
-        Chrome/56.0.2924.87 Safari/537.36
-    path: /tr
-    early-data-header-name: Sec-WebSocket-Protocol
-    max-early-data: 2560
-- name: 🇺🇸美国 Trojan-WS 05
-  type: trojan
-  server: 104.16.244.102
+      Host: piracy-android.video-streams.org
+    path: /ws
+  skip-cert-verify: true
+- client-fingerprint: chrome
+  name: 🇺🇸美国 VLESS-WS 19
+  network: ws
   port: 443
-  password: 273e3ba1-ef63-47c1-88db-c368bf1e8736
+  server: 146.75.37.242
+  servername: joyfuller-altruists.quick-cdn.net
+  tls: true
+  type: vless
   udp: true
-  network: ws
-  client-fingerprint: chrome
-  sni: musetest.pages.dev
+  uuid: d2285863-72f2-4ba5-8046-21f5066877ab
   ws-opts:
-    path: /
+    headers:
+      Host: joyfuller-altruists.quick-cdn.net
+    path: /ws
   skip-cert-verify: true
-- name: 🇺🇸美国 Trojan-WS 06
-  type: trojan
-  server: 172.64.151.227
-  port: 443
-  password: 273e3ba1-ef63-47c1-88db-c368bf1e8736
-  udp: true
+- client-fingerprint: chrome
+  name: 🇷🇺俄罗斯 VLESS-WS 20
   network: ws
-  client-fingerprint: chrome
-  sni: musetest.pages.dev
-  ws-opts:
-    path: /
-  skip-cert-verify: true
-- name: 🇺🇸美国 Trojan-WS 07
-  type: trojan
-  server: singapore.com
-  port: 443
-  password: bpb-trojan
+  port: 7443
+  server: 201.24.113.15
+  servername: rockdash113.argonaft2.online
+  tls: true
+  type: vless
   udp: true
-  network: ws
-  client-fingerprint: randomized
-  sni: kargar001.pages.dev
+  uuid: 69d4ab17-6127-4dd2-a5da-b583f29c1993
   ws-opts:
-    path: /tr?ed=2560
-  skip-cert-verify: true
-- name: 🇺🇸美国 Trojan-WS 08
-  type: trojan
-  server: 172.66.0.118
-  port: 443
-  password: zhs000666
-  udp: true
-  network: ws
-  client-fingerprint: chrome
-  sni: 666-4sd.pages.dev
-  ws-opts:
-    path: /
-  skip-cert-verify: true
-- name: 🇺🇸美国 Trojan-WS 09
-  type: trojan
-  server: 104.26.5.57
-  port: 443
-  password: bpb-trojan
-  udp: true
-  network: ws
-  client-fingerprint: chrome
-  sni: kargar001.pages.dev
-  ws-opts:
-    path: /tr?ed=2560
-  skip-cert-verify: true
-- name: 🇺🇸美国 Trojan-WS 10
-  type: trojan
-  server: 172.64.155.112
-  port: 443
-  password: 273e3ba1-ef63-47c1-88db-c368bf1e8736
-  udp: true
-  network: ws
-  client-fingerprint: chrome
-  sni: musetest.pages.dev
-  ws-opts:
-    path: /
-  skip-cert-verify: true
-- name: 🇺🇸美国 Trojan-WS 11
-  type: trojan
-  server: 104.17.216.149
-  port: 443
-  password: 273e3ba1-ef63-47c1-88db-c368bf1e8736
-  udp: true
-  network: ws
-  client-fingerprint: chrome
-  sni: musetest.pages.dev
-  ws-opts:
-    path: /
-  skip-cert-verify: true
-- name: 🇺🇸美国 Trojan-WS 12
-  type: trojan
-  server: 172.64.146.66
-  port: 8443
-  password: ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f
-  udp: true
-  network: ws
-  client-fingerprint: chrome
-  sni: jiangjc.pages.dev
-  ws-opts:
-    path: /
-  skip-cert-verify: true
-- name: 🇺🇸美国 Trojan-WS 13
-  type: trojan
-  server: 172.67.69.156
-  port: 443
-  password: 273e3ba1-ef63-47c1-88db-c368bf1e8736
-  udp: true
-  network: ws
-  client-fingerprint: chrome
-  sni: musetest.pages.dev
-  ws-opts:
-    path: /
-  skip-cert-verify: true
-- name: 🇺🇸美国 Trojan-WS 14
-  type: trojan
-  server: 104.17.187.57
-  port: 443
-  password: zhs000666
-  udp: true
-  network: ws
-  client-fingerprint: chrome
-  sni: 666-4sd.pages.dev
-  ws-opts:
-    path: /
-  skip-cert-verify: true
-- name: 🇺🇸美国 Trojan-WS 15
-  type: trojan
-  server: 104.18.35.86
-  port: 2096
-  password: '123456'
-  udp: true
-  network: ws
-  client-fingerprint: chrome
-  sni: 321dfbc6.uir-9i6.pages.dev
-  skip-cert-verify: true
-  ws-opts:
-    path: /
-- name: 🇺🇸美国 Trojan-WS 16
-  type: trojan
-  server: 104.16.221.44
-  port: 443
-  password: 273e3ba1-ef63-47c1-88db-c368bf1e8736
-  udp: true
-  network: ws
-  client-fingerprint: chrome
-  sni: musetest.pages.dev
-  ws-opts:
-    path: /
-  skip-cert-verify: true
-- name: 🇨🇦加拿大 Trojan-WS 17
-  type: trojan
-  server: 188.114.98.0
-  port: 443
-  password: ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f
-  udp: true
-  network: ws
-  client-fingerprint: unsafe
-  sni: jiangjc.pages.dev
-  ws-opts:
-    path: /
-  skip-cert-verify: true
-- name: 🇺🇸美国 Trojan-WS 18
-  type: trojan
-  server: 104.18.41.217
-  port: 443
-  password: 273e3ba1-ef63-47c1-88db-c368bf1e8736
-  udp: true
-  network: ws
-  client-fingerprint: chrome
-  sni: musetest.pages.dev
-  ws-opts:
-    path: /
+    headers:
+      Host: rockdash113.argonaft2.online
+    path: /api
   skip-cert-verify: true
 proxy-groups:
 - name: 节点选择
@@ -1049,10 +991,19 @@ proxy-groups:
   - 🇺🇸美国 Reality 15
   - 🇺🇸美国 Reality 16
   - 🇺🇸美国 Reality 17
-  - 🇺🇸美国 Reality 18
+  - 🇪🇪Estonia Reality 18
   - 🇺🇸美国 Reality 19
   - 🇺🇸美国 Reality 20
   - 🇺🇸美国 Reality 21
+  - 🇺🇸美国 Reality 22
+  - 🇺🇸美国 Reality 23
+  - 🇺🇸美国 Reality 24
+  - 🇺🇸美国 Reality 25
+  - 🇺🇸美国 Reality 26
+  - 🇺🇸美国 Reality 27
+  - 🇺🇸美国 Reality 28
+  - 🇺🇸美国 Reality 29
+  - 🇬🇧英国 Reality 30
   - 🇺🇸美国 Hysteria2 01
   - 🇺🇸美国 Hysteria2 02
   - 🇺🇸美国 Hysteria2 03
@@ -1061,57 +1012,48 @@ proxy-groups:
   - 🇺🇸美国 Hysteria2 06
   - 🇺🇸美国 Hysteria2 07
   - 🇺🇸美国 Hysteria2 08
-  - 🇺🇸美国 Hysteria2 09
-  - 🇸🇪瑞典 Hysteria2 10
+  - 🇨🇦加拿大 Hysteria2 09
+  - 🇺🇸美国 Hysteria2 10
   - 🇳🇱荷兰 Hysteria2 11
-  - 🇳🇱荷兰 Hysteria2 12
-  - 🇳🇱荷兰 Hysteria2 13
-  - 🇸🇪瑞典 Hysteria2 14
+  - 🇩🇪德国 Hysteria2 12
+  - 🇺🇸美国 Hysteria2 13
+  - 🇳🇱荷兰 Hysteria2 14
   - 🇳🇱荷兰 Hysteria2 15
   - 🇳🇱荷兰 Hysteria2 16
-  - 🇺🇸美国 Hysteria2 17
-  - 🇨🇭瑞士 Hysteria2 18
-  - 🇺🇸美国 Hysteria2 19
+  - 🇳🇱荷兰 Hysteria2 17
+  - 🇳🇱荷兰 Hysteria2 18
+  - 🇸🇪瑞典 Hysteria2 19
   - 🇩🇪德国 Hysteria2 20
-  - 🇩🇪德国 Hysteria2 21
+  - 🇬🇧英国 Hysteria2 21
+  - 🇯🇵日本 Hysteria2 22
+  - 🇨🇭瑞士 Hysteria2 23
+  - 🇨🇭瑞士 Hysteria2 24
+  - 🇯🇵日本 Hysteria2 25
+  - 🇸🇪瑞典 Hysteria2 26
+  - 🇸🇬新加坡 Hysteria2 27
+  - 🇫🇷法国 Hysteria2 28
+  - 🇦🇺澳大利亚 Hysteria2 29
+  - 🇰🇷韩国 Hysteria2 30
   - 🇺🇸美国 VLESS-WS 01
-  - 🇺🇸美国 VLESS-WS 02
+  - 🇨🇦加拿大 VLESS-WS 02
   - 🇺🇸美国 VLESS-WS 03
   - 🇺🇸美国 VLESS-WS 04
-  - 🇨🇷Costa Rica VLESS-WS 05
+  - 🇺🇸美国 VLESS-WS 05
   - 🇺🇸美国 VLESS-WS 06
-  - 🇺🇸美国 VLESS-WS 07
+  - 🇨🇦加拿大 VLESS-WS 07
   - 🇺🇸美国 VLESS-WS 08
   - 🇺🇸美国 VLESS-WS 09
   - 🇺🇸美国 VLESS-WS 10
   - 🇺🇸美国 VLESS-WS 11
-  - 🇺🇸美国 VLESS-WS 12
-  - 🇺🇸美国 VLESS-WS 13
+  - 🇨🇦加拿大 VLESS-WS 12
+  - 🇨🇦加拿大 VLESS-WS 13
   - 🇺🇸美国 VLESS-WS 14
   - 🇺🇸美国 VLESS-WS 15
-  - 🇺🇸美国 VLESS-WS 16
-  - 🇨🇦加拿大 VLESS-WS 17
-  - 🇨🇦加拿大 VLESS-WS 18
+  - 🇨🇦加拿大 VLESS-WS 16
+  - 🇺🇸美国 VLESS-WS 17
+  - 🇺🇸美国 VLESS-WS 18
   - 🇺🇸美国 VLESS-WS 19
-  - 🇺🇸美国 VLESS-WS 20
-  - 🇺🇸美国 Trojan-WS 01
-  - 🇺🇸美国 Trojan-WS 02
-  - 🇺🇸美国 Trojan-WS 03
-  - 🇺🇸美国 Trojan-WS 04
-  - 🇺🇸美国 Trojan-WS 05
-  - 🇺🇸美国 Trojan-WS 06
-  - 🇺🇸美国 Trojan-WS 07
-  - 🇺🇸美国 Trojan-WS 08
-  - 🇺🇸美国 Trojan-WS 09
-  - 🇺🇸美国 Trojan-WS 10
-  - 🇺🇸美国 Trojan-WS 11
-  - 🇺🇸美国 Trojan-WS 12
-  - 🇺🇸美国 Trojan-WS 13
-  - 🇺🇸美国 Trojan-WS 14
-  - 🇺🇸美国 Trojan-WS 15
-  - 🇺🇸美国 Trojan-WS 16
-  - 🇨🇦加拿大 Trojan-WS 17
-  - 🇺🇸美国 Trojan-WS 18
+  - 🇷🇺俄罗斯 VLESS-WS 20
 - name: 自动选择
   type: url-test
   proxies:
@@ -1132,10 +1074,19 @@ proxy-groups:
   - 🇺🇸美国 Reality 15
   - 🇺🇸美国 Reality 16
   - 🇺🇸美国 Reality 17
-  - 🇺🇸美国 Reality 18
+  - 🇪🇪Estonia Reality 18
   - 🇺🇸美国 Reality 19
   - 🇺🇸美国 Reality 20
   - 🇺🇸美国 Reality 21
+  - 🇺🇸美国 Reality 22
+  - 🇺🇸美国 Reality 23
+  - 🇺🇸美国 Reality 24
+  - 🇺🇸美国 Reality 25
+  - 🇺🇸美国 Reality 26
+  - 🇺🇸美国 Reality 27
+  - 🇺🇸美国 Reality 28
+  - 🇺🇸美国 Reality 29
+  - 🇬🇧英国 Reality 30
   - 🇺🇸美国 Hysteria2 01
   - 🇺🇸美国 Hysteria2 02
   - 🇺🇸美国 Hysteria2 03
@@ -1144,57 +1095,48 @@ proxy-groups:
   - 🇺🇸美国 Hysteria2 06
   - 🇺🇸美国 Hysteria2 07
   - 🇺🇸美国 Hysteria2 08
-  - 🇺🇸美国 Hysteria2 09
-  - 🇸🇪瑞典 Hysteria2 10
+  - 🇨🇦加拿大 Hysteria2 09
+  - 🇺🇸美国 Hysteria2 10
   - 🇳🇱荷兰 Hysteria2 11
-  - 🇳🇱荷兰 Hysteria2 12
-  - 🇳🇱荷兰 Hysteria2 13
-  - 🇸🇪瑞典 Hysteria2 14
+  - 🇩🇪德国 Hysteria2 12
+  - 🇺🇸美国 Hysteria2 13
+  - 🇳🇱荷兰 Hysteria2 14
   - 🇳🇱荷兰 Hysteria2 15
   - 🇳🇱荷兰 Hysteria2 16
-  - 🇺🇸美国 Hysteria2 17
-  - 🇨🇭瑞士 Hysteria2 18
-  - 🇺🇸美国 Hysteria2 19
+  - 🇳🇱荷兰 Hysteria2 17
+  - 🇳🇱荷兰 Hysteria2 18
+  - 🇸🇪瑞典 Hysteria2 19
   - 🇩🇪德国 Hysteria2 20
-  - 🇩🇪德国 Hysteria2 21
+  - 🇬🇧英国 Hysteria2 21
+  - 🇯🇵日本 Hysteria2 22
+  - 🇨🇭瑞士 Hysteria2 23
+  - 🇨🇭瑞士 Hysteria2 24
+  - 🇯🇵日本 Hysteria2 25
+  - 🇸🇪瑞典 Hysteria2 26
+  - 🇸🇬新加坡 Hysteria2 27
+  - 🇫🇷法国 Hysteria2 28
+  - 🇦🇺澳大利亚 Hysteria2 29
+  - 🇰🇷韩国 Hysteria2 30
   - 🇺🇸美国 VLESS-WS 01
-  - 🇺🇸美国 VLESS-WS 02
+  - 🇨🇦加拿大 VLESS-WS 02
   - 🇺🇸美国 VLESS-WS 03
   - 🇺🇸美国 VLESS-WS 04
-  - 🇨🇷Costa Rica VLESS-WS 05
+  - 🇺🇸美国 VLESS-WS 05
   - 🇺🇸美国 VLESS-WS 06
-  - 🇺🇸美国 VLESS-WS 07
+  - 🇨🇦加拿大 VLESS-WS 07
   - 🇺🇸美国 VLESS-WS 08
   - 🇺🇸美国 VLESS-WS 09
   - 🇺🇸美国 VLESS-WS 10
   - 🇺🇸美国 VLESS-WS 11
-  - 🇺🇸美国 VLESS-WS 12
-  - 🇺🇸美国 VLESS-WS 13
+  - 🇨🇦加拿大 VLESS-WS 12
+  - 🇨🇦加拿大 VLESS-WS 13
   - 🇺🇸美国 VLESS-WS 14
   - 🇺🇸美国 VLESS-WS 15
-  - 🇺🇸美国 VLESS-WS 16
-  - 🇨🇦加拿大 VLESS-WS 17
-  - 🇨🇦加拿大 VLESS-WS 18
+  - 🇨🇦加拿大 VLESS-WS 16
+  - 🇺🇸美国 VLESS-WS 17
+  - 🇺🇸美国 VLESS-WS 18
   - 🇺🇸美国 VLESS-WS 19
-  - 🇺🇸美国 VLESS-WS 20
-  - 🇺🇸美国 Trojan-WS 01
-  - 🇺🇸美国 Trojan-WS 02
-  - 🇺🇸美国 Trojan-WS 03
-  - 🇺🇸美国 Trojan-WS 04
-  - 🇺🇸美国 Trojan-WS 05
-  - 🇺🇸美国 Trojan-WS 06
-  - 🇺🇸美国 Trojan-WS 07
-  - 🇺🇸美国 Trojan-WS 08
-  - 🇺🇸美国 Trojan-WS 09
-  - 🇺🇸美国 Trojan-WS 10
-  - 🇺🇸美国 Trojan-WS 11
-  - 🇺🇸美国 Trojan-WS 12
-  - 🇺🇸美国 Trojan-WS 13
-  - 🇺🇸美国 Trojan-WS 14
-  - 🇺🇸美国 Trojan-WS 15
-  - 🇺🇸美国 Trojan-WS 16
-  - 🇨🇦加拿大 Trojan-WS 17
-  - 🇺🇸美国 Trojan-WS 18
+  - 🇷🇺俄罗斯 VLESS-WS 20
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
